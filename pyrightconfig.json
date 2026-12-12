@@ -1,0 +1,12 @@
+{
+  "include": [
+    "kosher-menu-scanner/backend",
+    "backend"
+  ],
+  "extraPaths": [
+    "D:\\Lib\\site-packages",
+    "kosher-menu-scanner/backend",
+    "backend"
+  ],
+  "pythonPath": "D:\\python.exe"
+}

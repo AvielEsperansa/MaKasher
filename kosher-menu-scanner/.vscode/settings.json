@@ -1,0 +1,13 @@
+{
+  "python.defaultInterpreterPath": "D:\\python.exe",
+  "python.analysis.extraPaths": [
+    "D:\\Lib\\site-packages",
+    "${workspaceFolder}/backend",
+    "${workspaceFolder}"
+  ],
+  "python.autoComplete.extraPaths": [
+    "D:\\Lib\\site-packages",
+    "${workspaceFolder}/backend",
+    "${workspaceFolder}"
+  ]
+}

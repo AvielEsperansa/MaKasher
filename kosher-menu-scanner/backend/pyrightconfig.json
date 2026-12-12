@@ -1,0 +1,10 @@
+{
+  "include": [
+    "."
+  ],
+  "extraPaths": [
+    "D:\\Lib\\site-packages",
+    "."
+  ],
+  "pythonPath": "D:\\python.exe"
+}

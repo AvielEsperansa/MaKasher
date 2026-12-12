@@ -1,0 +1,13 @@
+{
+  "python.defaultInterpreterPath": "D:\\python.exe",
+  "python.analysis.extraPaths": [
+    "D:\\Lib\\site-packages",
+    "${workspaceFolder}/kosher-menu-scanner/backend",
+    "${workspaceFolder}/backend"
+  ],
+  "python.autoComplete.extraPaths": [
+    "D:\\Lib\\site-packages",
+    "${workspaceFolder}/kosher-menu-scanner/backend",
+    "${workspaceFolder}/backend"
+  ]
+}
