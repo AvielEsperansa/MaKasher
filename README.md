@@ -1,4 +1,4 @@
-# MaKasher (KosherLens / כשר-לנס) 🍽️
+# MaKasher (KosherLens) 🍽️
 
 > **AI-Powered Menu Scanner PWA for Kosher Travelers Abroad**
 
